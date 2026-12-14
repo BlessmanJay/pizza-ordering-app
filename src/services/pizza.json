@@ -1,0 +1,28 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "name": "Margherita",
+      "unitPrice": 12,
+      "imageUrl": "https://dclaevazetcjjkrzczpc.supabase.co/storage/v1/object/public/pizzas/pizza-1.jpg",
+      "ingredients": ["tomato", "mozzarella", "basil"],
+      "soldOut": false
+    },
+    {
+      "id": 2,
+      "name": "Capricciosa",
+      "unitPrice": 14,
+      "imageUrl": "https://dclaevazetcjjkrzczpc.supabase.co/storage/v1/object/public/pizzas/pizza-2.jpg",
+      "ingredients": ["tomato", "mozzarella", "ham", "mushrooms", "artichoke"],
+      "soldOut": true
+    },
+    {
+      "id": 3,
+      "name": "Romana",
+      "unitPrice": 15,
+      "imageUrl": "https://dclaevazetcjjkrzczpc.supabase.co/storage/v1/object/public/pizzas/pizza-3.jpg",
+      "ingredients": ["tomato", "mozzarella", "prosciutto"],
+      "soldOut": false
+    }
+  ]
+}
